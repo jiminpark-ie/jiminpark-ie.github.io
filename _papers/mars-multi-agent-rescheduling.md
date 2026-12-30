@@ -63,3 +63,8 @@ Evaluated on the nrelated parallel machine scheduling problem (UPMSP) with
 comprehensive constraints, MARS accurately executes user requests, produces
 transparent explanations of schedule changes, and generalizes to larger problem
 sizes.
+
+### Acknowledgments
+
+The authors sincerely thank Seung Kyu Yoon (skyoon1109@kaist.ac.kr) for helping visualize MARS.
+The visualization was developed with the assistance of Claude (Anthropic).
