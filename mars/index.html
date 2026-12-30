@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>MARS What-if Rescheduling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <h1><span class="mark" aria-hidden="true"></span>MARS</h1>
+          <span class="sub"
+            >What-if rescheduling on unrelated parallel machines
+            <span
+              class="mono notation"
+              title="Graham notation: unrelated parallel machines, sequence-dependent setup times, precedence constraints, machine eligibility"
+              >R | s<sub>ijk</sub>, prec, M<sub>j</sub></span
+            ></span
+          >
+        </div>
+        <nav class="topctl" id="topctl" aria-label="Instance and model settings"></nav>
+      </header>
+
+      <section class="composer" id="composer" aria-label="What-if request"></section>
+      <div id="banner" aria-live="polite"></div>
+
+      <div class="bench">
+        <aside class="panel rail" aria-label="MARS pipeline">
+          <header>
+            <h2>Pipeline <span class="gap-tag g1">request → edit</span></h2>
+          </header>
+          <div id="trace"></div>
+        </aside>
+        <div class="right">
+          <section class="panel" aria-label="Schedule">
+            <header>
+              <h2>Schedule <span class="gap-tag g2">what changed</span></h2>
+              <div class="gantt-tools" id="gantt-tools"></div>
+            </header>
+            <div id="gantt" class="gbody"></div>
+            <div class="legend" id="legend"></div>
+          </section>
+          <div class="duo">
+            <section class="panel" aria-label="Explanation">
+              <header>
+                <h2>Explanation <span class="gap-tag g2">why</span></h2>
+              </header>
+              <div class="body" id="expl"></div>
+            </section>
+            <section class="panel" aria-label="Causal chain">
+              <header><h2>Causal chain</h2></header>
+              <div class="body" id="chain"></div>
+            </section>
+          </div>
+          <section class="panel" aria-label="Metrics and checks">
+            <header><h2>Metrics and checks</h2></header>
+            <div class="body" id="metrics"></div>
+          </section>
+          <section class="panel" aria-label="Schedule versions">
+            <header><h2>Versions</h2></header>
+            <div class="body hist" id="history"></div>
+          </section>
+        </div>
+      </div>
+      <footer class="foot" id="foot"></footer>
+    </div>
+    <div id="dlg"></div>
+    <script src="replay.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
